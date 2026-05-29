@@ -1,0 +1,906 @@
+/* ==========================================================================
+   Design System & Theme Variables
+   ========================================================================== */
+:root {
+  /* Fonts */
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+
+  /* Common Layout Variables */
+  --radius-xl: 24px;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow-premium: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Theme 1: Obsidian (Dark/Deep Slate) --- */
+.theme-obsidian {
+  --bg-gradient: linear-gradient(135deg, #0d0f12 0%, #15181e 100%);
+  --calc-bg: rgba(25, 30, 40, 0.65);
+  --calc-border: rgba(255, 255, 255, 0.08);
+  --calc-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --text-dim: #6b7280;
+
+  --btn-num-bg: rgba(255, 255, 255, 0.05);
+  --btn-num-hover: rgba(255, 255, 255, 0.1);
+  --btn-num-active: rgba(255, 255, 255, 0.15);
+  --btn-num-text: #f3f4f6;
+
+  --btn-op-bg: rgba(99, 102, 241, 0.15);
+  --btn-op-hover: rgba(99, 102, 241, 0.25);
+  --btn-op-active: rgba(99, 102, 241, 0.35);
+  --btn-op-text: #818cf8;
+
+  --btn-ctrl-bg: rgba(239, 68, 68, 0.1);
+  --btn-ctrl-hover: rgba(239, 68, 68, 0.2);
+  --btn-ctrl-active: rgba(239, 68, 68, 0.3);
+  --btn-ctrl-text: #f87171;
+
+  --btn-eq-bg: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  --btn-eq-hover: linear-gradient(135deg, #818cf8 0%, #6366f1 100%);
+  --btn-eq-active: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+  --btn-eq-text: #ffffff;
+  --btn-eq-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+
+  --accent-color: #6366f1;
+  --accent-glow: rgba(99, 102, 241, 0.5);
+  --screen-bg: rgba(10, 12, 16, 0.4);
+
+  --orb-color-1: #4f46e5;
+  --orb-color-2: #06b6d4;
+  --orb-color-3: #d946ef;
+}
+
+/* --- Theme 2: Alabaster (Light/Clean) --- */
+.theme-alabaster {
+  --bg-gradient: linear-gradient(135deg, #eef2f6 0%, #d5dde6 100%);
+  --calc-bg: rgba(255, 255, 255, 0.7);
+  --calc-border: rgba(0, 0, 0, 0.05);
+  --calc-shadow: 0 25px 50px -12px rgba(50, 65, 85, 0.15);
+  
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --text-dim: #94a3b8;
+
+  --btn-num-bg: rgba(0, 0, 0, 0.03);
+  --btn-num-hover: rgba(0, 0, 0, 0.06);
+  --btn-num-active: rgba(0, 0, 0, 0.1);
+  --btn-num-text: #1e293b;
+
+  --btn-op-bg: rgba(79, 70, 229, 0.08);
+  --btn-op-hover: rgba(79, 70, 229, 0.15);
+  --btn-op-active: rgba(79, 70, 229, 0.22);
+  --btn-op-text: #4f46e5;
+
+  --btn-ctrl-bg: rgba(225, 29, 72, 0.08);
+  --btn-ctrl-hover: rgba(225, 29, 72, 0.15);
+  --btn-ctrl-active: rgba(225, 29, 72, 0.22);
+  --btn-ctrl-text: #e11d48;
+
+  --btn-eq-bg: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  --btn-eq-hover: linear-gradient(135deg, #818cf8 0%, #6366f1 100%);
+  --btn-eq-active: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+  --btn-eq-text: #ffffff;
+  --btn-eq-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+
+  --accent-color: #4f46e5;
+  --accent-glow: rgba(79, 70, 229, 0.3);
+  --screen-bg: rgba(255, 255, 255, 0.5);
+
+  --orb-color-1: #c7d2fe;
+  --orb-color-2: #e9d5ff;
+  --orb-color-3: #fbcfe8;
+}
+
+/* --- Theme 3: Cyberpunk Neon (Glow/Retro-Futurism) --- */
+.theme-neon {
+  --bg-gradient: linear-gradient(135deg, #05000a 0%, #0d001a 100%);
+  --calc-bg: rgba(13, 0, 26, 0.65);
+  --calc-border: rgba(157, 78, 221, 0.25);
+  --calc-shadow: 0 0 30px rgba(157, 78, 221, 0.15), 0 0 15px rgba(57, 255, 20, 0.1);
+  
+  --text-main: #39ff14;
+  --text-muted: #bd00ff;
+  --text-dim: #7b2cbf;
+
+  --btn-num-bg: rgba(255, 255, 255, 0.02);
+  --btn-num-hover: rgba(57, 255, 20, 0.08);
+  --btn-num-active: rgba(57, 255, 20, 0.15);
+  --btn-num-text: #ffffff;
+
+  --btn-op-bg: rgba(189, 0, 255, 0.08);
+  --btn-op-hover: rgba(189, 0, 255, 0.18);
+  --btn-op-active: rgba(189, 0, 255, 0.28);
+  --btn-op-text: #bd00ff;
+
+  --btn-ctrl-bg: rgba(255, 110, 0, 0.08);
+  --btn-ctrl-hover: rgba(255, 110, 0, 0.18);
+  --btn-ctrl-active: rgba(255, 110, 0, 0.28);
+  --btn-ctrl-text: #ff6e00;
+
+  --btn-eq-bg: linear-gradient(135deg, #39ff14 0%, #9d4edd 100%);
+  --btn-eq-hover: linear-gradient(135deg, #5eff3e 0%, #b57cff 100%);
+  --btn-eq-active: linear-gradient(135deg, #24cc00 0%, #7b2cbf 100%);
+  --btn-eq-text: #030008;
+  --btn-eq-shadow: 0 0 15px rgba(57, 255, 20, 0.6), 0 0 5px rgba(157, 78, 221, 0.4);
+
+  --accent-color: #39ff14;
+  --accent-glow: rgba(57, 255, 20, 0.6);
+  --screen-bg: rgba(5, 0, 15, 0.7);
+
+  --orb-color-1: #7b2cbf;
+  --orb-color-2: #39ff14;
+  --orb-color-3: #240046;
+}
+
+/* ==========================================================================
+   Global & Reset Styles
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding: 20px;
+  position: relative;
+  transition: background var(--transition-slow);
+}
+
+/* Decorative Background Glows */
+.background-decorations {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.35;
+  transition: background var(--transition-slow);
+  animation: floatOrb 20s infinite ease-in-out;
+}
+
+.orb-1 {
+  width: 500px;
+  height: 500px;
+  background: var(--orb-color-1);
+  top: -100px;
+  right: -50px;
+  animation-duration: 25s;
+}
+
+.orb-2 {
+  width: 450px;
+  height: 450px;
+  background: var(--orb-color-2);
+  bottom: -150px;
+  left: -50px;
+  animation-duration: 18s;
+}
+
+.orb-3 {
+  width: 350px;
+  height: 350px;
+  background: var(--orb-color-3);
+  top: 40%;
+  left: 30%;
+  animation-duration: 22s;
+}
+
+@keyframes floatOrb {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(50px, -40px) scale(1.1);
+  }
+  66% {
+    transform: translate(-30px, 30px) scale(0.95);
+  }
+}
+
+/* ==========================================================================
+   Calculator Main Container
+   ========================================================================== */
+.calculator-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  background: var(--calc-bg);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid var(--calc-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--calc-shadow);
+  overflow: hidden;
+  transition: width var(--transition-normal), max-width var(--transition-normal), 
+              background var(--transition-slow), border-color var(--transition-slow),
+              box-shadow var(--transition-slow);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Expansion transition when Scientific mode is active on wider screens */
+@media (min-width: 600px) {
+  .calculator-container.scientific-active {
+    max-width: 680px;
+  }
+}
+
+/* ==========================================================================
+   Header controls
+   ========================================================================== */
+.calc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 24px 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-main);
+  transition: color var(--transition-slow);
+}
+
+.logo-icon {
+  stroke: var(--accent-color);
+  filter: drop-shadow(0 0 6px var(--accent-glow));
+  transition: stroke var(--transition-slow);
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+}
+
+.logo-text span {
+  font-weight: 300;
+  opacity: 0.7;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.header-btn:hover {
+  color: var(--text-main);
+  background-color: rgba(255, 255, 255, 0.06);
+  transform: scale(1.05);
+}
+
+.header-btn:active {
+  transform: scale(0.95);
+}
+
+.header-btn.active {
+  color: var(--accent-color);
+  filter: drop-shadow(0 0 4px var(--accent-glow));
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Theme Dot Selector */
+.theme-selector {
+  display: flex;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  padding: 4px 6px;
+  gap: 6px;
+  border: 1px solid var(--calc-border);
+}
+
+.theme-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.theme-dot:hover {
+  transform: scale(1.2);
+}
+
+.theme-dot.active {
+  border-color: #ffffff;
+  transform: scale(1.1);
+}
+
+.theme-dot.dot-obsidian {
+  background-color: #6366f1;
+}
+
+.theme-dot.dot-alabaster {
+  background-color: #4f46e5;
+}
+
+.theme-dot.dot-neon {
+  background-color: #39ff14;
+}
+
+/* ==========================================================================
+   Mode Switcher Layout
+   ========================================================================== */
+.mode-switcher-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px 16px;
+}
+
+.mode-switcher {
+  position: relative;
+  display: flex;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: var(--radius-md);
+  padding: 4px;
+  border: 1px solid var(--calc-border);
+  width: fit-content;
+}
+
+.mode-btn {
+  position: relative;
+  z-index: 2;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 0.85rem;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: color var(--transition-normal);
+}
+
+.mode-btn.active {
+  color: #ffffff;
+}
+
+.theme-alabaster .mode-btn.active {
+  color: #ffffff;
+}
+
+.mode-slider {
+  position: absolute;
+  z-index: 1;
+  top: 4px;
+  left: 4px;
+  height: calc(100% - 8px);
+  width: calc(50% - 4px);
+  background: var(--accent-color);
+  box-shadow: 0 2px 10px var(--accent-glow);
+  border-radius: 8px;
+  transition: transform var(--transition-normal), background var(--transition-slow);
+}
+
+.calculator-container.scientific-active .mode-slider {
+  transform: translateX(100%);
+}
+
+/* Angle mode indicator (Degree / Radian) */
+.angle-mode-container {
+  animation: fadeIn var(--transition-normal);
+}
+
+.angle-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--calc-border);
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.angle-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-main);
+  border-color: var(--accent-color);
+}
+
+.angle-btn:active {
+  transform: scale(0.95);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   Screen Display Styling
+   ========================================================================== */
+.display-panel {
+  background: var(--screen-bg);
+  margin: 0 24px 20px;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--calc-border);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-height: 120px;
+  word-break: break-all;
+  position: relative;
+  transition: background var(--transition-slow), border-color var(--transition-slow);
+}
+
+.expression-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  text-align: right;
+  /* hide scrollbar */
+  scrollbar-width: none;
+}
+.expression-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.expression-display {
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  min-height: 24px;
+  line-height: 1.5;
+  transition: color var(--transition-slow);
+}
+
+.result-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 10px;
+  gap: 15px;
+}
+
+.result-display {
+  font-family: var(--font-sans);
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1;
+  text-align: right;
+  flex-grow: 1;
+  overflow-x: auto;
+  scrollbar-width: none;
+  transition: color var(--transition-slow);
+}
+
+.result-display::-webkit-scrollbar {
+  display: none;
+}
+
+.copy-btn {
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.copy-btn:hover {
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Clipboard tooltips */
+.copy-btn .tooltip {
+  visibility: hidden;
+  position: absolute;
+  bottom: 125%;
+  right: 0;
+  background-color: var(--accent-color);
+  color: #fff;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  transform: translateY(5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  pointer-events: none;
+}
+
+.copy-btn.copied .tooltip {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   Keypad & Buttons Grid
+   ========================================================================== */
+.keypad-panel {
+  padding: 0 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-grow: 1;
+}
+
+/* Collapsible Scientific Grid */
+.scientific-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-slow), opacity var(--transition-slow);
+}
+
+.calculator-container.scientific-active .scientific-grid {
+  opacity: 1;
+  max-height: 300px;
+  /* On scientific mode, standard gets a layout update on wider screens */
+}
+
+.standard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Button design */
+.btn {
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  font-weight: 500;
+  height: 60px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-fast), color var(--transition-fast), 
+              transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active, .btn.keyboard-active {
+  transform: translateY(1px) scale(0.96);
+}
+
+/* Colors matching actions */
+.btn-num {
+  background: var(--btn-num-bg);
+  color: var(--btn-num-text);
+  border: 1px solid var(--calc-border);
+}
+
+.btn-num:hover {
+  background: var(--btn-num-hover);
+}
+
+.btn-num:active, .btn-num.keyboard-active {
+  background: var(--btn-num-active);
+}
+
+.btn-op {
+  background: var(--btn-op-bg);
+  color: var(--btn-op-text);
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+.btn-op:hover {
+  background: var(--btn-op-hover);
+}
+
+.btn-op:active, .btn-op.keyboard-active {
+  background: var(--btn-op-active);
+}
+
+.btn-ctrl {
+  background: var(--btn-ctrl-bg);
+  color: var(--btn-ctrl-text);
+}
+
+.btn-ctrl:hover {
+  background: var(--btn-ctrl-hover);
+}
+
+.btn-ctrl:active, .btn-ctrl.keyboard-active {
+  background: var(--btn-ctrl-active);
+}
+
+.btn-sci {
+  background: var(--btn-num-bg);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: 1px solid var(--calc-border);
+}
+
+.btn-sci:hover {
+  background: var(--btn-num-hover);
+  color: var(--text-main);
+}
+
+.btn-sci:active, .btn-sci.keyboard-active {
+  background: var(--btn-num-active);
+}
+
+.btn-equals {
+  background: var(--btn-eq-bg);
+  color: var(--btn-eq-text);
+  box-shadow: var(--btn-eq-shadow);
+  grid-column: span 1;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.btn-equals:hover {
+  background: var(--btn-eq-hover);
+  box-shadow: 0 10px 22px rgba(99, 102, 241, 0.45);
+}
+
+.btn-equals:active, .btn-equals.keyboard-active {
+  background: var(--btn-eq-active);
+}
+
+/* Make specific keys double size if needed or layout fits */
+/* In Cyberpunk mode: we add an extra layer of glow on borders */
+.theme-neon .btn {
+  box-shadow: inset 0 0 5px rgba(57, 255, 20, 0.1);
+  border-color: rgba(57, 255, 20, 0.15);
+}
+.theme-neon .btn-op {
+  border-color: rgba(189, 0, 255, 0.3);
+}
+.theme-neon .btn-op:hover {
+  box-shadow: 0 0 10px rgba(189, 0, 255, 0.2);
+}
+.theme-neon .btn-sci:hover {
+  box-shadow: 0 0 10px rgba(57, 255, 20, 0.2);
+}
+
+/* ==========================================================================
+   Calculations History Drawer
+   ========================================================================== */
+.history-sidebar {
+  position: absolute;
+  top: 0;
+  right: -320px;
+  width: 320px;
+  height: 100%;
+  background: var(--calc-bg);
+  backdrop-filter: blur(35px);
+  -webkit-backdrop-filter: blur(35px);
+  border-left: 1px solid var(--calc-border);
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-slow);
+}
+
+.history-sidebar.active {
+  transform: translateX(-320px);
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid var(--calc-border);
+}
+
+.history-header h3 {
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.close-btn:hover {
+  color: var(--text-main);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.history-list {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--calc-border) transparent;
+}
+
+.history-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.history-list::-webkit-scrollbar-thumb {
+  background-color: var(--calc-border);
+  border-radius: 10px;
+}
+
+.empty-history {
+  color: var(--text-dim);
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* History Item Card */
+.history-item {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--calc-border);
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  transition: transform var(--transition-fast), background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.history-item:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--accent-color);
+}
+
+.history-item-exp {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  word-break: break-all;
+  text-align: right;
+  width: 100%;
+}
+
+.history-item-res {
+  font-family: var(--font-sans);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.history-footer {
+  padding: 20px;
+  border-top: 1px solid var(--calc-border);
+}
+
+.btn-clear-hist {
+  width: 100%;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  color: #f87171;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.btn-clear-hist:hover {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: #ef4444;
+  color: #ffffff;
+}
+
+.btn-clear-hist:active {
+  transform: scale(0.98);
+}
+
+/* ==========================================================================
+   Responsive Multi-Column Layout (Wide Screens Scientific Mode)
+   ========================================================================== */
+@media (min-width: 600px) {
+  /* When scientific mode is active, rearrange grids side-by-side */
+  .calculator-container.scientific-active .keypad-panel {
+    flex-direction: row;
+    gap: 16px;
+  }
+
+  .calculator-container.scientific-active .scientific-grid {
+    grid-template-columns: repeat(3, 1fr);
+    width: 44%;
+    max-height: unset;
+    opacity: 1;
+    gap: 12px;
+  }
+
+  .calculator-container.scientific-active .standard-grid {
+    width: 56%;
+    gap: 12px;
+  }
+  
+  .calculator-container.scientific-active .btn {
+    height: 52px;
+    font-size: 1.15rem;
+  }
+  
+  .calculator-container.scientific-active .btn-equals {
+    font-size: 1.3rem;
+  }
+}
